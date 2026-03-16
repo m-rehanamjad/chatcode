@@ -1,0 +1,73 @@
+@import "stream-chat-react/dist/css/v2/index.css";
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  /* Stream Chat Overrides */
+  --str-chat__primary-color: #3b82f6;
+  --str-chat__active-primary-color: #2563eb;
+  --str-chat__surface-background-color: #111827;
+  --str-chat__secondary-surface-background-color: #1f2937;
+  --str-chat__primary-surface-background-color: #374151;
+  --str-chat__navigation-background-color: #111827;
+  --str-chat__message-textarea-background-color: #1f2937;
+  --str-chat__message-textarea-border-color: #374151;
+  --str-chat__border-radius: 12px;
+  --str-chat__overlay-background-color: rgba(0, 0, 0, 0.5);
+}
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
